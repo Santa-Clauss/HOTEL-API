@@ -1,5 +1,5 @@
 // Локально (http://localhost) работает прямой http://server.vippo.ru.
-export const HOST = import.meta.env.VITE_API_HOST || 'https://server.vippo.ru'
+export const HOST = import.meta.env.VITE_API_HOST || 'https://server.vippo.ru/'
 export const API = HOST + '/api'
 
 export const HEADERS = {
