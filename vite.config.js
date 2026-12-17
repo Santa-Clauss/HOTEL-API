@@ -4,7 +4,7 @@ import { defineConfig } from 'vite'
 import vue from '@vitejs/plugin-vue'
 
 export default defineConfig({
-  base: '/HOTEL-API2/',
+  base: '/HOTEL-API/',
   plugins: [
     vue(),
   ],
