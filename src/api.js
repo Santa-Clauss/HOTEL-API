@@ -11,7 +11,7 @@ export const HEADERS = {
 //и с полным доменом). замена на настоящий адрес сервера/прокси.
 export function fixPhoto(url) {
   if (!url) return ''
-  return url.replace('https://server/', HOST + '/')
+  return url.replace('http://server/', HOST + '/')
 }
 
 
