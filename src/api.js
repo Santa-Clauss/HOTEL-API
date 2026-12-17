@@ -1,5 +1,5 @@
 // Локально (http://localhost) работает прямой http://server.vippo.ru.
-export const HOST = import.meta.env.VITE_API_HOST || 'https://server.vippo.ru/'
+export const HOST = import.meta.env.VITE_API_HOST || 'https://server.vippo.ru'
 export const API = HOST + '/api'
 
 export const HEADERS = {
@@ -11,7 +11,7 @@ export const HEADERS = {
 //и с полным доменом). замена на настоящий адрес сервера/прокси.
 export function fixPhoto(url) {
   if (!url) return ''
-  return url.replace('http://server/', HOST + '/')
+  return url.replace('https://server/', HOST + '/')
 }
 
 
